@@ -1,0 +1,230 @@
+{
+  "date": "2026-11-29",
+  "voice": "ja-JP-Chirp3-HD-Kore",
+  "tracks": [
+    {
+      "file": "jingle.m4a",
+      "title": "オープニングごあいさつ(松村)",
+      "duration": 18,
+      "link": null,
+      "channel": "ai",
+      "channelName": "AIニュース"
+    },
+    {
+      "file": "audio/2026-11-29/ai-01.mp3",
+      "title": "導入",
+      "duration": 35,
+      "link": null,
+      "channel": "ai",
+      "channelName": "AIニュース"
+    },
+    {
+      "file": "audio/2026-11-29/ai-02.mp3",
+      "title": "1. 「クロードはAI研究をサボタージュするのか」実験",
+      "duration": 156,
+      "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "channel": "ai",
+      "channelName": "AIニュース"
+    },
+    {
+      "file": "audio/2026-11-29/ai-03.mp3",
+      "title": "2. ハギングフェイスに悪意あるジージーユーエフモデル、2000人以上がダウンロード",
+      "duration": 152,
+      "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "channel": "ai",
+      "channelName": "AIニュース"
+    },
+    {
+      "file": "audio/2026-11-29/ai-04.mp3",
+      "title": "3. 「コードで描くAIイラスト」という新しいアプローチ",
+      "duration": 128,
+      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "channel": "ai",
+      "channelName": "AIニュース"
+    },
+    {
+      "file": "audio/2026-11-29/ai-05.mp3",
+      "title": "その他ニュース",
+      "duration": 3,
+      "link": null,
+      "channel": "ai",
+      "channelName": "AIニュース"
+    },
+    {
+      "file": "audio/2026-11-29/ai-06.mp3",
+      "title": "4. 大家のAIアシスタントの誤情報で退去させられた女性",
+      "duration": 36,
+      "link": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+      "channel": "ai",
+      "channelName": "AIニュース"
+    },
+    {
+      "file": "audio/2026-11-29/ai-07.mp3",
+      "title": "5. キャラクター・エーアイが破産競売、2100万人の会話データが対象に",
+      "duration": 38,
+      "link": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/",
+      "channel": "ai",
+      "channelName": "AIニュース"
+    },
+    {
+      "file": "audio/2026-11-29/ai-08.mp3",
+      "title": "6. AIが取る仕事と残る仕事",
+      "duration": 64,
+      "link": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+      "channel": "ai",
+      "channelName": "AIニュース"
+    },
+    {
+      "file": "audio/2026-11-29/ai-09.mp3",
+      "title": "7. 「物理学ブレイクスルーシミュレーター」という風刺サイト",
+      "duration": 37,
+      "link": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+      "channel": "ai",
+      "channelName": "AIニュース"
+    },
+    {
+      "file": "audio/2026-11-29/ai-10.mp3",
+      "title": "今日のAIレッスン",
+      "duration": 91,
+      "link": null,
+      "channel": "ai",
+      "channelName": "AIニュース"
+    },
+    {
+      "file": "audio/2026-11-29/ai-11.mp3",
+      "title": "締め",
+      "duration": 14,
+      "link": null,
+      "channel": "ai",
+      "channelName": "AIニュース"
+    },
+    {
+      "file": "audio/2026-11-29/food-01.mp3",
+      "title": "導入",
+      "duration": 27,
+      "link": null,
+      "channel": "food",
+      "channelName": "飲食×AI"
+    },
+    {
+      "file": "audio/2026-11-29/food-02.mp3",
+      "title": "1. 消費税減税と物価高に揺れる外食産業、\"生き残り策\"が本格化",
+      "duration": 94,
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqYTZSSnhvT0RpV0FZaG5fazNqQm1nOEZOeWdSYVhCTmVmd2N2Zno0dVRYUjc1cjBBUVZlUFBRS2VWbnpkbzR4Ui1hV2xhUFRwemlLb3VzRmYzbEhTeWlnLXJxNmVXWlFkZGFQXzB3",
+      "channel": "food",
+      "channelName": "飲食×AI"
+    },
+    {
+      "file": "audio/2026-11-29/food-03.mp3",
+      "title": "2. 大阪市が30パーセント上乗せの食事券、本当に飲食店の助けになるのか？",
+      "duration": 111,
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTFEycE53bWo2QVdvVzhQT1RfcWdqS29TNktTX2xRN2QxM1hZMWxmUkNqQklrMl9BeWxDU3pMV05ibFpFYzdlYS1sbm5Hb1VYM0o3OFdMYkJjcHM1Zl9DSW9VZTBwc3ZrVzF4OXRENUpJOGRnWEE0NjNwQnFZM0F5MDZnS0NXUHhE",
+      "channel": "food",
+      "channelName": "飲食×AI"
+    },
+    {
+      "file": "audio/2026-11-29/food-04.mp3",
+      "title": "3. デリカフーズホールディングスが食材や資材を外食店舗に届けるサプライ事業を展開",
+      "duration": 84,
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1UaFlfTUdkSHV0NktSWDJzbjd3bnJCTmhGX1U1a0RqZHgxWUpSb0JQM3RtSkV6cndzN1kzSTJaQkNodkRtcGtUX0kzRQ",
+      "channel": "food",
+      "channelName": "飲食×AI"
+    },
+    {
+      "file": "audio/2026-11-29/food-05.mp3",
+      "title": "4. サイゼリヤに挑むゼンショーの勝算",
+      "duration": 67,
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKU1VuRGhsLTJ2OGVEWmstSVh0cjh5YlU2VHI4WUVtbUI1MVVCMDVKcTA2TVJCamdzWjh1U0hzTnI0QzIyekZoUk1BVnAza1ZGaFE",
+      "channel": "food",
+      "channelName": "飲食×AI"
+    },
+    {
+      "file": "audio/2026-11-29/food-06.mp3",
+      "title": "5. 地元の運送会社がラーメン店を出店、イオンモール伊達が開業",
+      "duration": 64,
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54bHRhVFc5RUVSb25iSEYzZ2tmV0ZnbWc0a1hEWDIyd3lId1JoQ1NWbXJwa3lBbFhCaDdJeFF5Z2JLM2MxMS1XZ05TVnp4OWwycERWemY3TnBFbERoTnBWaG9ZQS1ETmdq",
+      "channel": "food",
+      "channelName": "飲食×AI"
+    },
+    {
+      "file": "audio/2026-11-29/food-07.mp3",
+      "title": "締め",
+      "duration": 18,
+      "link": null,
+      "channel": "food",
+      "channelName": "飲食×AI"
+    },
+    {
+      "file": "audio/2026-11-29/money-01.mp3",
+      "title": "導入",
+      "duration": 23,
+      "link": null,
+      "channel": "money",
+      "channelName": "AIで稼ぐ"
+    },
+    {
+      "file": "audio/2026-11-29/money-02.mp3",
+      "title": "1. アンソロピックの24時間常駐型エージェント「クロード デュエット」が日本でも解禁",
+      "duration": 93,
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YckpuRGxZbEtwVFV3RHZmQzhNRDRETmhMakRmLVpzTHFFdVRWdjVFMC1ieWpWVlhSV3d2ZmJkWUJrTWpVZUdMazFsUDZpZjB0dG1RN041UHpVWWlnSnFPUVlKQVZmUEE4NzFkcTk5MHZaR3ZsSTYybl8tNXc2dmc?oc=5",
+      "channel": "money",
+      "channelName": "AIで稼ぐ"
+    },
+    {
+      "file": "audio/2026-11-29/money-03.mp3",
+      "title": "2. デザイナー1人、1カ月でリリース完了——UI設計の95%をエーアイエージェントに任せた現場",
+      "duration": 103,
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pbk1Fb29xYzlpeVFjR1BLdTR2S0lSTTF5Yy0tQnVNcktIeGV2S2F0TWdLYTh1c0xCc0JzdnFqZVM4V1ZudFdER2pKclV6aWZIdjlhWUlqQmtfZw?oc=5",
+      "channel": "money",
+      "channelName": "AIで稼ぐ"
+    },
+    {
+      "file": "audio/2026-11-29/money-04.mp3",
+      "title": "3. 715ドルのトークン代で1枚の絵を作った話——エーアイのコストを甘く見るな",
+      "duration": 80,
+      "link": "https://elliotbonneville.com/a-715-painting/",
+      "channel": "money",
+      "channelName": "AIで稼ぐ"
+    },
+    {
+      "file": "audio/2026-11-29/money-05.mp3",
+      "title": "4. 今週の個人開発ピックアップ——ブラウザで動くエーアイ、マルチエージェント基盤、日替わりパズルゲーム",
+      "duration": 97,
+      "link": "https://tesseracted.com/experiments-llm-os/",
+      "channel": "money",
+      "channelName": "AIで稼ぐ"
+    },
+    {
+      "file": "audio/2026-11-29/money-06.mp3",
+      "title": "締め",
+      "duration": 14,
+      "link": null,
+      "channel": "money",
+      "channelName": "AIで稼ぐ"
+    },
+    {
+      "file": "audio/2026-11-29/story-01.mp3",
+      "title": "導入",
+      "duration": 18,
+      "link": null,
+      "channel": "story",
+      "channelName": "心に残る接客"
+    },
+    {
+      "file": "audio/2026-11-29/story-02.mp3",
+      "title": "1. モヤシ1皿で白飯7杯　その母親に女性店主がとった行動",
+      "duration": 198,
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9hNUdaa3pGQ2NrNDVvaG5VR2thNDc4OVlwODFreVV4NjZfV2tITVl4YThDbjhiT3ZsSWxPUXF3aGZNWWRZQmNxaHBzTGdMYTdsTmdVOF9KQVkzVDZHNHhJOUlweHpoQXA3RFlISHJDQdIBdEFVX3lxTFBFRkNjTF9BdjBKMjYwQmY5SGt6M1BMaElROF9LRndiWW5xWXFycll0V1ZYVkxtdmcyVlhVeTJwYmRQRlppWGgxeGx5WUd6ZW9sOXl2QUpHMEdlNTZZN1VMUk4yN0NOaWtBeDV6b3NncXQwOUs2?oc=5",
+      "channel": "story",
+      "channelName": "心に残る接客"
+    },
+    {
+      "file": "audio/2026-11-29/story-03.mp3",
+      "title": "締め",
+      "duration": 12,
+      "link": null,
+      "channel": "story",
+      "channelName": "心に残る接客"
+    }
+  ]
+}
