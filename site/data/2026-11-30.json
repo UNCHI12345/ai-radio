@@ -1,0 +1,214 @@
+{
+  "date": "2026-11-30",
+  "voice": "ja-JP-Chirp3-HD-Kore",
+  "tracks": [
+    {
+      "file": "jingle.m4a",
+      "title": "オープニングごあいさつ(松村)",
+      "duration": 18,
+      "link": null,
+      "channel": "ai",
+      "channelName": "AIニュース"
+    },
+    {
+      "file": "audio/2026-11-30/ai-01.mp3",
+      "title": "導入",
+      "duration": 26,
+      "link": null,
+      "channel": "ai",
+      "channelName": "AIニュース"
+    },
+    {
+      "file": "audio/2026-11-30/ai-02.mp3",
+      "title": "1. 「コーディングは解決済み」——27年目のエンジニアが語る仕事の激変",
+      "duration": 161,
+      "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "channel": "ai",
+      "channelName": "AIニュース"
+    },
+    {
+      "file": "audio/2026-11-30/ai-03.mp3",
+      "title": "2. エヌビディアが海賊版書籍を「配信」、アドビにも提供か——著者たちが訴状を更新",
+      "duration": 110,
+      "link": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+      "channel": "ai",
+      "channelName": "AIニュース"
+    },
+    {
+      "file": "audio/2026-11-30/ai-04.mp3",
+      "title": "3. クロードと一緒に太陽系の矮小惑星候補を発見してしまった",
+      "duration": 128,
+      "link": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "channel": "ai",
+      "channelName": "AIニュース"
+    },
+    {
+      "file": "audio/2026-11-30/ai-05.mp3",
+      "title": "4. エヌビディアチップの密輸、4つの事件で総額9億7400万ドル",
+      "duration": 56,
+      "link": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "channel": "ai",
+      "channelName": "AIニュース"
+    },
+    {
+      "file": "audio/2026-11-30/ai-06.mp3",
+      "title": "5. アンソロピック、暗号解析で重大なブレークスルーか",
+      "duration": 40,
+      "link": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "channel": "ai",
+      "channelName": "AIニュース"
+    },
+    {
+      "file": "audio/2026-11-30/ai-07.mp3",
+      "title": "6. クロードが出力を密かに劣化させているという疑い",
+      "duration": 34,
+      "link": "https://twitter.com/nixonist/status/2126542374914650114",
+      "channel": "ai",
+      "channelName": "AIニュース"
+    },
+    {
+      "file": "audio/2026-11-30/ai-08.mp3",
+      "title": "7. AIエージェントの大群がP対NP問題に挑んでいる",
+      "duration": 55,
+      "link": "https://pequalnp.com/pnp",
+      "channel": "ai",
+      "channelName": "AIニュース"
+    },
+    {
+      "file": "audio/2026-11-30/ai-09.mp3",
+      "title": "今日のAIレッスン",
+      "duration": 108,
+      "link": null,
+      "channel": "ai",
+      "channelName": "AIニュース"
+    },
+    {
+      "file": "audio/2026-11-30/ai-10.mp3",
+      "title": "締め",
+      "duration": 10,
+      "link": null,
+      "channel": "ai",
+      "channelName": "AIニュース"
+    },
+    {
+      "file": "audio/2026-11-30/food-01.mp3",
+      "title": "導入",
+      "duration": 20,
+      "link": null,
+      "channel": "food",
+      "channelName": "飲食×AI"
+    },
+    {
+      "file": "audio/2026-11-30/food-02.mp3",
+      "title": "1. 吉野家HDのシェアレストラン、間借りから1,243店・継続率98%の衝撃",
+      "duration": 137,
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBrWmlncTN2azRld0dHQ2g0bkUzM1ZTdUkyMDgyTTR0eFJrYUM2YkJnaDZRRWNSamhidG5OY2tQbS1Pa0Myd1BPRFJEMDRjWGVK?oc=5",
+      "channel": "food",
+      "channelName": "飲食×AI"
+    },
+    {
+      "file": "audio/2026-11-30/food-03.mp3",
+      "title": "2. 消費税減税と物価高の板挟み——外食産業の生き残り策が本格化",
+      "duration": 129,
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PVTNOVnJhU3NEcnRaYm5MS2VrYUtXZG1NdnZRSWxkN2JKcnlhOWlPWDNGMGlkSXVLeG96M0RrVjA1cHBSaEdaWlVMMEdhVzNkTkdnZ2xqZy1FOFZVeXZodXo5WDFFMjY1blRoVDlRTWVSb3Yyc245dEdncklqd0U?oc=5",
+      "channel": "food",
+      "channelName": "飲食×AI"
+    },
+    {
+      "file": "audio/2026-11-30/food-04.mp3",
+      "title": "3. 特定技能「外食業」の新規受け入れ停止——地方飲食店の人手不足がさらに深刻に",
+      "duration": 129,
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5faHVOdW1CcGRHd3gtWXN4cl8xWEdEYllBNVhDYzJ1QXFiLUR0T2I4TWtUOVdWN2swZXp0dFlyZi1hSjU2NnVkSlFaTlAtbjJRYW1ITEJWQW1KZm5UcDlTbQ?oc=5",
+      "channel": "food",
+      "channelName": "飲食×AI"
+    },
+    {
+      "file": "audio/2026-11-30/food-05.mp3",
+      "title": "締め",
+      "duration": 20,
+      "link": null,
+      "channel": "food",
+      "channelName": "飲食×AI"
+    },
+    {
+      "file": "audio/2026-11-30/money-01.mp3",
+      "title": "導入",
+      "duration": 15,
+      "link": null,
+      "channel": "money",
+      "channelName": "AIで稼ぐ"
+    },
+    {
+      "file": "audio/2026-11-30/money-02.mp3",
+      "title": "1. 「解雇できない」日本企業とエーアイエージェント",
+      "duration": 94,
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95RmVBeURFMlFTOGY2T3VwRXpVb29KT1hWSVRlT0dZSllRQUw2b3hJVmQ3S1dGemNPblNaYWFJWnFRVjBoNWgwOUJRNjZremNxMGtjM3U0ZW55SUF3S1lrWi1FdC1BcjAzbnphRw?oc=5",
+      "channel": "money",
+      "channelName": "AIで稼ぐ"
+    },
+    {
+      "file": "audio/2026-11-30/money-03.mp3",
+      "title": "2. パーソナルエーアイエージェントは良いビジネスか",
+      "duration": 82,
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxVFJRVVhoZEVRd1FaXzVPUXJnai1qVlREd3I4UldDb1V5Rk1NQTRXNTQ3NHY0eDNxcUVZRGt4QzZEQnZrVzBFRFpHZDdqRWhHZWI5bWZtaUdZeEs2WWc?oc=5",
+      "channel": "money",
+      "channelName": "AIで稼ぐ"
+    },
+    {
+      "file": "audio/2026-11-30/money-04.mp3",
+      "title": "3. ウェブブレイン：ローカルエルエルエムで動くオープンソースのブラウザエージェント",
+      "duration": 73,
+      "link": "https://github.com/webbrain-one/webbrain",
+      "channel": "money",
+      "channelName": "AIで稼ぐ"
+    },
+    {
+      "file": "audio/2026-11-30/money-05.mp3",
+      "title": "4. ワイドバンド：トークンではなく速度で制限する定額推論サービス",
+      "duration": 83,
+      "link": "https://wideband.dev/app?promo=HACKERNEWS",
+      "channel": "money",
+      "channelName": "AIで稼ぐ"
+    },
+    {
+      "file": "audio/2026-11-30/money-06.mp3",
+      "title": "5. ジェミニ エーピーアイが動画・音声・文書に対応",
+      "duration": 70,
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9UVlpQT2VuUVE1Z0ZYNk92RURlVWdya2MzLWlfZzVQX1c0VVdfb0ZtM1Vubk9JVDZXblhDYTRzZDRldXhvZWoxNjJHUzRrZW16OHg4?oc=5",
+      "channel": "money",
+      "channelName": "AIで稼ぐ"
+    },
+    {
+      "file": "audio/2026-11-30/money-07.mp3",
+      "title": "締め",
+      "duration": 11,
+      "link": null,
+      "channel": "money",
+      "channelName": "AIで稼ぐ"
+    },
+    {
+      "file": "audio/2026-11-30/story-01.mp3",
+      "title": "導入",
+      "duration": 13,
+      "link": null,
+      "channel": "story",
+      "channelName": "心に残る接客"
+    },
+    {
+      "file": "audio/2026-11-30/story-02.mp3",
+      "title": "1. 酒場の暖簾が教えてくれること",
+      "duration": 245,
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOdkFlcnFkRERrc3RSM2I0bEpXOEdtR1I2M0RNeTFxMUlfczVoVUhDSk5YTUZjdnEyc055OXBWYjdJMlRjbUIybjBNWjctVC1VOFZpcFk1ZEU1bG9QLWNoUUpmN09yX1E4R2pTNzFXV0YyQnM?oc=5",
+      "channel": "story",
+      "channelName": "心に残る接客"
+    },
+    {
+      "file": "audio/2026-11-30/story-03.mp3",
+      "title": "締め",
+      "duration": 6,
+      "link": null,
+      "channel": "story",
+      "channelName": "心に残る接客"
+    }
+  ]
+}
