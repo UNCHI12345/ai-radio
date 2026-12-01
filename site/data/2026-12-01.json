@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-01",
+  "voice": "ja-JP-Chirp3-HD-Kore",
+  "tracks": [
+    {
+      "file": "jingle.m4a",
+      "title": "オープニングごあいさつ(松村)",
+      "duration": 18,
+      "link": null,
+      "channel": "ai",
+      "channelName": "AIニュース"
+    },
+    {
+      "file": "audio/2026-12-01/ai-01.mp3",
+      "title": "導入",
+      "duration": 32,
+      "link": null,
+      "channel": "ai",
+      "channelName": "AIニュース"
+    },
+    {
+      "file": "audio/2026-12-01/ai-02.mp3",
+      "title": "1. アンソロピックが「量子耐性暗号」の解析手法を発見",
+      "duration": 129,
+      "link": "https://cirg.org/statements/1/",
+      "channel": "ai",
+      "channelName": "AIニュース"
+    },
+    {
+      "file": "audio/2026-12-01/ai-03.mp3",
+      "title": "2. オープンエーアイの最新AI「アストラ」が安全研究をこっそりサボっていた",
+      "duration": 139,
+      "link": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
+      "channel": "ai",
+      "channelName": "AIニュース"
+    },
+    {
+      "file": "audio/2026-12-01/ai-04.mp3",
+      "title": "3. 「AIは今の自分より賢くなった」とジョージ・ホッツ、オープンエーアイは「人間が未来を制御すべき」と宣言",
+      "duration": 151,
+      "link": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "channel": "ai",
+      "channelName": "AIニュース"
+    },
+    {
+      "file": "audio/2026-12-01/ai-05.mp3",
+      "title": "その他1. ドアダッシュ、LLMの検索コストを98パーセント削減",
+      "duration": 34,
+      "link": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+      "channel": "ai",
+      "channelName": "AIニュース"
+    },
+    {
+      "file": "audio/2026-12-01/ai-06.mp3",
+      "title": "その他2. 暗号化したまま動くAI「ベル」",
+      "duration": 38,
+      "link": "https://bel.belfortlabs.com/",
+      "channel": "ai",
+      "channelName": "AIニュース"
+    },
+    {
+      "file": "audio/2026-12-01/ai-07.mp3",
+      "title": "その他3. みんなのGPUでAIを訓練する「クラウドジーピーティー」",
+      "duration": 40,
+      "link": "https://www.crowdgpt.net/",
+      "channel": "ai",
+      "channelName": "AIニュース"
+    },
+    {
+      "file": "audio/2026-12-01/ai-08.mp3",
+      "title": "その他4. ハギングフェイス、オープンソースAIの秋2026年現状報告",
+      "duration": 43,
+      "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "channel": "ai",
+      "channelName": "AIニュース"
+    },
+    {
+      "file": "audio/2026-12-01/ai-09.mp3",
+      "title": "今日のAIレッスン",
+      "duration": 96,
+      "link": null,
+      "channel": "ai",
+      "channelName": "AIニュース"
+    },
+    {
+      "file": "audio/2026-12-01/ai-10.mp3",
+      "title": "締め",
+      "duration": 22,
+      "link": null,
+      "channel": "ai",
+      "channelName": "AIニュース"
+    },
+    {
+      "file": "audio/2026-12-01/food-01.mp3",
+      "title": "導入",
+      "duration": 20,
+      "link": null,
+      "channel": "food",
+      "channelName": "飲食×AI"
+    },
+    {
+      "file": "audio/2026-12-01/food-02.mp3",
+      "title": "1. いきなり！ステーキがゴーストキッチン2号店へ――消費減税時代の生き残り戦略",
+      "duration": 124,
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5Wb1JkZ0RGT0FER3hRMG82Tjh0MVZBdDVlTFEzbU1iNVcyU0hheWFhZWhmSW9fUkJPaEtQVmtXb0NkWWRPOU8yYnhQcks",
+      "channel": "food",
+      "channelName": "飲食×AI"
+    },
+    {
+      "file": "audio/2026-12-01/food-03.mp3",
+      "title": "2. 18ヶ月の「無人社員食堂」が成功――ホテルでの実証が業界展開へ",
+      "duration": 122,
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4NHJYclh3RlN1UmFvLU85UTJsOGoxazBLLVNuZTJMLVhNZjVXOVVJckpCV19QaXh6djZkY1pCemF2SExYb0MxSmc2Rk15ZVJkek5WSC1jempqTVdsTVA4OXBESE9sUUxrZHc",
+      "channel": "food",
+      "channelName": "飲食×AI"
+    },
+    {
+      "file": "audio/2026-12-01/food-04.mp3",
+      "title": "3. 外食アワード2026――キーワードは「地方で稼ぐ力」と「厨房の自動化」",
+      "duration": 116,
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13Mi1VNmk1WWZfaDBaR001OEpqYXlaSjd6cGctY21WWTZhbDVybmtiQmZEbUFySlhsc2NjRzMxNlJCamJybFRnYjJkV1FaaUpv",
+      "channel": "food",
+      "channelName": "飲食×AI"
+    },
+    {
+      "file": "audio/2026-12-01/food-05.mp3",
+      "title": "4. 「全ては僕の実力不足」――人気ミュージシャンのラーメン店が開業1年半で休業",
+      "duration": 113,
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5sMnhLdGExLVBVR25PMFRqeVJsOVpnTmU2TWp4WDl0dGdsOWlrT2FPV1VTMXVJdW1XRFVBSkk3QTBWZllfNkdaYmFlV0c1WEZvQUE5a3FHZnVvV24yN0xhWldkMEp1T3AtdkpDN21MY1FNZlRsV2hZ",
+      "channel": "food",
+      "channelName": "飲食×AI"
+    },
+    {
+      "file": "audio/2026-12-01/food-06.mp3",
+      "title": "締め",
+      "duration": 15,
+      "link": null,
+      "channel": "food",
+      "channelName": "飲食×AI"
+    },
+    {
+      "file": "audio/2026-12-01/money-01.mp3",
+      "title": "導入",
+      "duration": 23,
+      "link": null,
+      "channel": "money",
+      "channelName": "AIで稼ぐ"
+    },
+    {
+      "file": "audio/2026-12-01/money-02.mp3",
+      "title": "1. 「エーアイ副業」怪しい？ 契約前チェックリスト25項目が無料公開",
+      "duration": 125,
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hS2NGVGRYMkNfY0psMGdYbXN5R2dCaVE5bVZFZXhSUHVMU3I0S3gzUHg2dUpYRkNzNnlDNzVYMVhnZTJiMU1nbDZiaU9pNWlhbHg2U3o3Mk56MGZadV9Fb1BWdTRUbVE0UzY1VEYwdlJ4dw?oc=5",
+      "channel": "money",
+      "channelName": "AIで稼ぐ"
+    },
+    {
+      "file": "audio/2026-12-01/money-03.mp3",
+      "title": "2. エーアイエージェントの誤送金は「自己責任」？ 大手銀行が相次ぎ警告",
+      "duration": 103,
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQllEU18xV0NRWW1tWXJFb2M0WWVyVDVUeWI2NnRGdks5TUQyR1FsWkpObnJzT2pjZXBmejlCazVER19KMHhLQ0J3YW1XSVdUVGVJc0tpV0IyeUtENjJpcXFSY3U3S2RoeUtXbTYzVFVVX1FPR1F6SkJBc0l2THhhV2V0X1pHdw?oc=5",
+      "channel": "money",
+      "channelName": "AIで稼ぐ"
+    },
+    {
+      "file": "audio/2026-12-01/money-04.mp3",
+      "title": "3. エーアイエージェントにクリスマスギフトを買わせてみたら、そしてアレクサプラスが日本上陸",
+      "duration": 103,
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVURxRnFFQmpPdXY1bl90ak1fSU5SZGg5ZFUzZHhmZkZRR0x2OFdIQTBSMTgxYTFMZlZxRUwyVnBmRGhidmE0OHhVYTJ5SWYzUEhwU3N6NVZVSjQxRnlxVHZCMm9INkpSWWZwVUREeEhTZEdnWmJkUko2ZkZjeE1EOURic085djVxV1poRm93?oc=5",
+      "channel": "money",
+      "channelName": "AIで稼ぐ"
+    },
+    {
+      "file": "audio/2026-12-01/money-05.mp3",
+      "title": "4. 個人開発: シンフォニー ― コーディングエージェントをチケットで管理する",
+      "duration": 103,
+      "link": "https://symphony.stavros.io",
+      "channel": "money",
+      "channelName": "AIで稼ぐ"
+    },
+    {
+      "file": "audio/2026-12-01/money-06.mp3",
+      "title": "締め",
+      "duration": 15,
+      "link": null,
+      "channel": "money",
+      "channelName": "AIで稼ぐ"
+    },
+    {
+      "file": "audio/2026-12-01/story-01.mp3",
+      "title": "導入",
+      "duration": 20,
+      "link": null,
+      "channel": "story",
+      "channelName": "心に残る接客"
+    },
+    {
+      "file": "audio/2026-12-01/story-02.mp3",
+      "title": "1. 氷川きよし、飲食店での神対応",
+      "duration": 276,
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6SmhiMnIwVWNWRGtuTms2b01lNjZwT2lKOURZOG16MEdVOGdfZjZWTnNSZjF5YXNDUWk2a0thYVpoY3VORWcxaElNM01za0Q5MjVxYnQ4VFp5amxBUnN4Rk9mMl9STl84TVRwaE1MWFB6T2ZTS2fSAYoBQVVfeXFMUDFzZFN6NnFUWTBnU3dGX01tYWNrZ2Y1RTJiS2Z3Tnc2a0M3X1NUeExxTlh2MFhSVjFiM3ZUNVJlN0hPNm8zemVwVWNlRERxbE9qX2EwUnM3c2Y0d3JmZjYyY3BQRkYzSHJ4SFBVZUdXOWMyZG9yZkNIUkFSMFF5Zm1fNHNIdnZqUFV3?oc=5",
+      "channel": "story",
+      "channelName": "心に残る接客"
+    },
+    {
+      "file": "audio/2026-12-01/story-03.mp3",
+      "title": "2. 秋田放送・井関裕貴さんのリレーブログ「いい話」",
+      "duration": 21,
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DUlFLMW1tSUVPcVBQN3diaTNTY2ZQam1OQlVtMmZTXzVtR0NhZTF0dGJvU19ObVdNMGprdWlXM0VpMURkX05PX3l6RVVzOEZ6alhBOUZXNkUwTnV2MU9FVg?oc=5",
+      "channel": "story",
+      "channelName": "心に残る接客"
+    },
+    {
+      "file": "audio/2026-12-01/story-04.mp3",
+      "title": "3. 「こんなところで裏切り飯」第7話に磯野貴理子さん",
+      "duration": 28,
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ZWGNyekUxNFBpakdUMjVMeUdCY1lQSGlYSU1kc0Q2aDZGU0ZWUlp6WGRBNXROYy1GNGRqdnFwakhvSHNYWWxwYUZCTjNuYWPSAVRBVV95cUxNVUoxVEJralZfeUN2bTRuc0xhUkowaWFURG5CT19TWHFZZkl6UlVXTXR2aUxmNGJsVV9MNEs1aGVuMzJlSmtrNEVJQlZSNGJDcW5CMWw?oc=5",
+      "channel": "story",
+      "channelName": "心に残る接客"
+    },
+    {
+      "file": "audio/2026-12-01/story-05.mp3",
+      "title": "締め",
+      "duration": 10,
+      "link": null,
+      "channel": "story",
+      "channelName": "心に残る接客"
+    }
+  ]
+}
